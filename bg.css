@@ -12,6 +12,7 @@ body {
   background: #f1f5f9;
   color: #263247;
   line-height: 1.6;
+  padding-top: 70px;
 }
 button,
 input,
@@ -76,6 +77,10 @@ select:focus {
   padding: 12px;
   background: #276;
   width: 100%;
+  top: 0;
+  left:0;
+  z-index: 1000;
+  
 }
 .navbar a {
   color: blue;
